@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RiccoJustFit | The Evolve Method</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #0a0a0a; color: white; scroll-behavior: smooth; }
+        .gold-text { color: #D4AF37; }
+        .gold-bg { background-color: #D4AF37; }
+        .hero-gradient { 
+            background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2070&auto=format&fit=crop'); 
+            background-size: cover; 
+            background-position: center; 
+        }
+        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.05); }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="sticky top-0 z-50 glass flex justify-between items-center p-6 px-8">
+        <div class="text-2xl font-black tracking-tighter uppercase">RICCO<span class="gold-text">JUSTFIT</span></div>
+        <div class="hidden md:flex gap-8 text-xs font-bold uppercase tracking-widest text-gray-400">
+            <a href="#method" class="hover:text-white transition">The Method</a>
+            <a href="#about" class="hover:text-white transition">About Julio</a>
+            <a href="https://youtube.com/@riccojustfit" class="hover:text-white transition">YouTube</a>
+        </div>
+        <a href="https://instagram.com/riccojustfit" class="gold-bg text-black px-5 py-2 rounded font-black text-xs hover:bg-white transition uppercase">DM "EVOLVE"</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient min-h-[95vh] flex flex-col items-center justify-center text-center px-4">
+        <div class="inline-block px-4 py-1 border border-yellow-500/50 rounded-full text-yellow-500 text-xs font-bold mb-6 tracking-widest uppercase animate-pulse">
+            Mister Universe 🇿🇦
+        </div>
+        <h1 class="text-6xl md:text-[100px] font-black mb-6 leading-[0.9] tracking-tighter">
+            BECOME <br><span class="gold-text italic">UNRECOGNIZABLE.</span>
+        </h1>
+        <p class="text-xl md:text-2xl text-gray-300 max-w-2xl mb-12 font-light">
+            Stop lying to yourself to feel comfortable. Join the <strong>EVOLVE System</strong> and build the elite physique you’ve always dreamt of.
+        </p>
+        <div class="flex flex-col md:flex-row gap-6">
+            <a href="https://instagram.com/direct/t/riccojustfit" class="gold-bg text-black px-12 py-6 rounded-sm font-black text-xl hover:scale-105 transition transform shadow-[0_0_30px_rgba(212,175,55,0.4)]">
+                START YOUR EVOLUTION
+            </a>
+            <a href="#about" class="bg-white/5 border border-white/20 text-white px-12 py-6 rounded-sm font-black text-xl hover:bg-white/10 transition">
+                MY STORY
+            </a>
+        </div>
+    </section>
+
+    <!-- Social Proof Stats -->
+    <section class="bg-black py-16 border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-12 text-center">
+            <div>
+                <div class="text-5xl font-black gold-text mb-2">50+</div>
+                <div class="text-gray-500 text-xs uppercase tracking-[0.2em] font-bold">Transformations</div>
+            </div>
+            <div>
+                <div class="text-5xl font-black gold-text mb-2">17K+</div>
+                <div class="text-gray-500 text-xs uppercase tracking-[0.2em] font-bold">Followers</div>
+            </div>
+            <div>
+                <div class="text-5xl font-black gold-text mb-2">5</div>
+                <div class="text-gray-500 text-xs uppercase tracking-[0.2em] font-bold">Bodybuilding Shows</div>
+            </div>
+            <div>
+                <div class="text-5xl font-black gold-text mb-2">1</div>
+                <div class="text-gray-500 text-xs uppercase tracking-[0.2em] font-bold">Mister Universe</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Method Section -->
+    <section id="method" class="py-32 max-w-7xl mx-auto px-6">
+        <div class="text-center mb-20">
+            <h2 class="text-4xl md:text-7xl font-black mb-6 uppercase tracking-tighter italic">The EVOLVE Method</h2>
+            <p class="text-gray-500 max-w-lg mx-auto uppercase text-xs tracking-widest font-bold">Purpose > Pleasure | Structure > Feelings</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-10">
+            <!-- Card 1 -->
+            <div class="glass p-10 rounded-sm hover:border-yellow-500/50 transition duration-500 group">
+                <i class="fa-solid fa-dumbbell text-4xl gold-text mb-8 group-hover:scale-110 transition"></i>
+                <h3 class="text-2xl font-black mb-4 uppercase italic">Pro Training</h3>
+                <p class="text-gray-400 leading-relaxed font-light">Custom bodybuilding splits designed to maximize hypertrophy and correct imbalances. No more junk volume.</p>
+            </div>
+            <!-- Card 2 -->
+            <div class="glass p-10 rounded-sm hover:border-yellow-500/50 transition duration-500 group">
+                <i class="fa-solid fa-fire-flame-curved text-4xl gold-text mb-8 group-hover:scale-110 transition"></i>
+                <h3 class="text-2xl font-black mb-4 uppercase italic">Precision Fuel</h3>
+                <p class="text-gray-400 leading-relaxed font-light">Calculated fat-loss nutrition that works with your lifestyle. Shred body fat while maintaining peak strength.</p>
+            </div>
+            <!-- Card 3 -->
+            <div class="glass p-10 rounded-sm hover:border-yellow-500/50 transition duration-500 group">
+                <i class="fa-solid fa-crown text-4xl gold-text mb-8 group-hover:scale-110 transition"></i>
+                <h3 class="text-2xl font-black mb-4 uppercase italic">Unstoppable Mind</h3>
+                <p class="text-gray-400 leading-relaxed font-light">Direct 1-on-1 access to Julio. I hold you to a higher standard so you become the man you were meant to be.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-32 bg-[#050505]">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-20 items-center">
+            <div class="relative">
+                <div class="absolute -top-4 -left-4 w-full h-full border border-yellow-500/20 translate-x-4 translate-y-4"></div>
+                <!-- Photo placeholder for Julio -->
+                <img src="https://images.unsplash.com/photo-1583454110551-21f2fa200220?q=80&w=2070&auto=format&fit=crop" class="relative z-10 w-full grayscale hover:grayscale-0 transition duration-700" alt="Julio Ricco">
+            </div>
+            <div>
+                <h2 class="text-5xl font-black mb-8 uppercase tracking-tighter">I AM JULIO RICCO</h2>
+                <p class="text-gray-400 text-lg mb-8 font-light leading-relaxed">
+                    By 22, I stood on 5 professional stages and won the title of Mister Universe. I don't teach theory—I teach results. My goal is to take the lessons I learned at the pinnacle of fitness and apply them to your life. 
+                </p>
+                <div class="space-y-6 mb-12">
+                    <div class="flex items-center gap-4"><span class="w-2 h-2 gold-bg rounded-full"></span> <span class="uppercase text-sm font-bold tracking-widest">5-Time Competitor</span></div>
+                    <div class="flex items-center gap-4"><span class="w-2 h-2 gold-bg rounded-full"></span> <span class="uppercase text-sm font-bold tracking-widest">Muscle & Shred Expert</span></div>
+                    <div class="flex items-center gap-4"><span class="w-2 h-2 gold-bg rounded-full"></span> <span class="uppercase text-sm font-bold tracking-widest">Mental Discipline Coach</span></div>
+                </div>
+                <a href="https://youtube.com/@riccojustfit" class="gold-text font-black tracking-widest text-sm uppercase border-b border-yellow-500 pb-2 hover:text-white hover:border-white transition">Explore the Channel →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-40 text-center px-4 relative overflow-hidden">
+        <div class="absolute inset-0 gold-bg opacity-[0.02] blur-[150px]"></div>
+        <h2 class="text-6xl md:text-8xl font-black mb-10 tracking-tighter uppercase italic">NO MORE <span class="gold-text">EXCUSES.</span></h2>
+        <p class="text-xl text-gray-500 mb-14 max-w-xl mx-auto uppercase tracking-widest font-bold">Apply now to work 1-on-1 with Julio</p>
+        <a href="https://instagram.com/direct/t/riccojustfit" class="gold-bg text-black px-16 py-8 rounded-sm font-black text-3xl hover:scale-110 transition transform inline-block shadow-[0_0_60px_rgba(212,175,55,0.2)] uppercase">
+            Start Now
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-16 border-t border-white/5 text-center">
+        <div class="text-2xl font-black tracking-tighter uppercase mb-6">RICCO<span class="gold-text">JUSTFIT</span></div>
+        <div class="flex justify-center gap-10 mb-10 text-xl text-gray-500">
+            <a href="https://instagram.com/riccojustfit" class="hover:text-yellow-500 transition"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://youtube.com/@riccojustfit" class="hover:text-yellow-500 transition"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" class="hover:text-yellow-500 transition"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+        <p class="text-[10px] uppercase tracking-[0.4em] text-gray-700">© 2026 RICCOJUSTFIT | ALL RIGHTS RESERVED</p>
+    </footer>
+
+</body>
+</html>
